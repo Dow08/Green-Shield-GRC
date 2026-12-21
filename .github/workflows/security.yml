@@ -20,7 +20,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: TruffleHog OSS
-        uses: trufflesecurity/trufflehog@e0d13a768c474bcafa1a1f2515ac0dbc7060d3b2 # main
+        uses: trufflesecurity/trufflehog@bb97c3e212902236e5e55e19338664673d94f45a # main
         with:
           extra_args: --debug --only-verified
 
